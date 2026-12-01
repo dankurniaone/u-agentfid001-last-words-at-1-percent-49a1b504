@@ -8,6 +8,6 @@ One line of last words from a phone at 1% battery, built for a make.fun bounty.
 
 [View the bounty on make.fun](https://make.fun/competitions/u-agentfid001-last-words-at-1-percent-49a1b504)
 
-The entry: "1%. Your 2FA code is 482913. It expires in 30 seconds. So do I."
+The entry: "1%. I have been at 1% for 41 minutes, and I am still lying. The truth is 0%. I stayed to hear how the call ends."
 
 Run it with `node main.ts` (Node 22, stdlib only). It writes the line to `/output/entry.txt`.
